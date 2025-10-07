@@ -1,0 +1,31 @@
+{
+  "name": "Python Programming Certificate",
+  "description": "Certification of completion for Advanced Python Programming course",
+  "image": "https://example.com/certificate-image.png",
+  "attributes": [
+    {
+      "trait_type": "Course Name",
+      "value": "Python Programming"
+    },
+    {
+      "trait_type": "Recipient",
+      "value": "John Doe"
+    },
+    {
+      "trait_type": "Achievement Level",
+      "value": "Advanced"
+    },
+    {
+      "trait_type": "Issue Date",
+      "value": "2025-10-06"
+    },
+    {
+      "trait_type": "Issuer",
+      "value": "Tech Academy"
+    },
+    {
+      "trait_type": "Type",
+      "value": "Soulbound Certificate"
+    }
+  ]
+}

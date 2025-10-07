@@ -1,0 +1,9 @@
+{
+  "contractAddress": "0xbc9bb1E472c072B085415481D83f11BBcC629915",
+  "contractName": "Certification NFT",
+  "contractSymbol": "CERT",
+  "deployer": "0x0842A97C52009b72a61CEF3666194f1f5D4244B1",
+  "network": "amoy",
+  "timestamp": "2025-10-07T03:59:14.945Z",
+  "blockExplorer": "https://amoy.polygonscan.com/address/0xbc9bb1E472c072B085415481D83f11BBcC629915"
+}
