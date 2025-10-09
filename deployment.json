@@ -1,9 +1,12 @@
 {
-  "contractAddress": "0xbc9bb1E472c072B085415481D83f11BBcC629915",
-  "contractName": "Certification NFT",
-  "contractSymbol": "CERT",
+  "contractAddress": "0xbc9bb1e472c072b085415481d83f11bbcc629915",
+  "contractName": "CertificationNFT",
   "deployer": "0x0842A97C52009b72a61CEF3666194f1f5D4244B1",
-  "network": "amoy",
-  "timestamp": "2025-10-07T03:59:14.945Z",
-  "blockExplorer": "https://amoy.polygonscan.com/address/0xbc9bb1E472c072B085415481D83f11BBcC629915"
+  "network": "polygon",
+  "chainId": 137,
+  "timestamp": "2025-10-08T03:49:38Z",
+  "blockNumber": 77396777,
+  "transactionHash": "0x010b2cc6edb495f7cce1a3cd3ea7df484bd2e63567e57af5b039bbf66023e4bc",
+  "blockExplorer": "https://polygonscan.com/address/0xbc9bb1e472c072b085415481d83f11bbcc629915",
+  "verified": false
 }

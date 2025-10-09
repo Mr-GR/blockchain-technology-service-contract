@@ -4,8 +4,22 @@ const fs = require("fs");
 async function main() {
   console.log("Deploying CertificationNFT contract...");
 
+  // Use EIP-1559 for faster confirmation
+  console.log(`Using maxFeePerGas: 60 gwei, maxPriorityFeePerGas: 35 gwei`);
+
   const CertificationNFT = await hre.ethers.getContractFactory("CertificationNFT");
-  const certNFT = await CertificationNFT.deploy();
+
+  // Deploy with EIP-1559 gas settings
+  const certNFT = await CertificationNFT.deploy({
+    gasLimit: 3000000,
+    maxFeePerGas: hre.ethers.parseUnits("60", "gwei"),
+    maxPriorityFeePerGas: hre.ethers.parseUnits("35", "gwei")
+  });
+
+  const txHash = certNFT.deploymentTransaction().hash;
+  console.log(`Transaction hash: ${txHash}`);
+  console.log(`Track on Polygonscan: https://polygonscan.com/tx/${txHash}`);
+  console.log("Waiting for confirmation...");
 
   await certNFT.waitForDeployment();
 
@@ -31,9 +45,9 @@ async function main() {
   console.log("1. Save this contract address for your frontend");
   console.log("2. Issue certifications using the contract");
   console.log("3. Verify on Polygonscan (optional):");
-  console.log(`   npx hardhat verify --network amoy ${address}`);
+  console.log(`   npx hardhat verify --network polygon ${address}`);
   console.log("\nView on Polygonscan:");
-  console.log(`   https://amoy.polygonscan.com/address/${address}`);
+  console.log(`   https://polygonscan.com/address/${address}`);
 
   // Save deployment info
   const deploymentInfo = {
@@ -43,7 +57,7 @@ async function main() {
     deployer: deployer.address,
     network: hre.network.name,
     timestamp: new Date().toISOString(),
-    blockExplorer: `https://amoy.polygonscan.com/address/${address}`
+    blockExplorer: `https://polygonscan.com/address/${address}`
   };
 
   fs.writeFileSync(
